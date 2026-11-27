@@ -20,6 +20,12 @@
 
 # 0.1.4 — 04/09/2026
 
+## Repository changes through 2026-11-10
+
+### 2026-11-10
+
+- Isolate save-discovery fixture from real user saves (`ed06651`).
+
 ## Shared interface polish
 
 - Rebuilt the universal footer metadata row with cleaner spacing, lighter typography and better-balanced column widths.
